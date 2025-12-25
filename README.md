@@ -6,7 +6,7 @@ Aplikasi ini berfungsi sebagai contoh penerapan dasar Flutter dalam pengelolaan 
 ---
 
 ## 🖼️ Preview Aplikasi
-![Tampilan Aplikasi](preview_demo.png)
+![Tampilan Aplikasi](note_apk_preview.png)
 
 ---
 
